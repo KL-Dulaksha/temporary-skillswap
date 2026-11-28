@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillSwap · Peer Skill Exchange</title>
+  <link rel="icon" type="image/png" href="images/SkillSwap%20Swapmark%20Logo%20half.png" />
+  <meta name="description" content="Trade skills, build community, and learn 1-on-1 with fellow university students—100% free peer-to-peer skill exchange." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=5.0" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- ========================================================
+       TOP GLOBAL NAVBAR
+  ======================================================== -->
+  <header id="main-navbar" class="navbar dark">
+    <div class="navbar-inner">
+      <button type="button" class="navbar-brand" data-view-target="home">
+        <img
+          src="images/SkillSwap%20Swapmark%20Logo.png"
+          alt="SkillSwap"
+          class="navbar-brand-logo"
+          width="184"
+          height="46"
+          fetchpriority="high"
+        />
+      </button>
+
+      <nav aria-label="Primary">
+        <ul class="navbar-links">
+          <li><button type="button" class="nav-link-item active" data-view="home" aria-current="page">Home</button></li>
+          <li><button type="button" class="nav-link-item" data-view="explore">Explore</button></li>
+          <li><button type="button" class="nav-link-item" data-view="how-it-works">How It Works</button></li>
+          <li><button type="button" class="nav-link-item" data-view="about">About</button></li>
+          <li><button type="button" class="nav-link-item" data-view="contact">Contact</button></li>
+        </ul>
+      </nav>
+
+      <search class="navbar-search">
+        <form id="global-search-form" role="search">
+          <label for="global-search-input" class="visually-hidden">Search for skills or people</label>
+          <img src="images/icons/category_search.svg" alt="" width="16" height="16" class="search-icon icon-img icon-md" aria-hidden="true" />
+          <input
+            type="search"
+            id="global-search-input"
+            name="q"
+            placeholder="Search skills or peers..."
+            autocorrect="off"
+            autocapitalize="none"
+            spellcheck="false"
+            enterkeyhint="search"
+          />
+        </form>
+      </search>
+
+      <div class="navbar-actions" id="navbar-actions-block">
+        <button type="button" class="btn btn-outline btn-sm" id="btn-google-signin">
+          <img src="images/google%20icon.png" alt="" width="16" height="16" class="btn-icon-img" aria-hidden="true" />
+          <span>Sign in with Google</span>
+        </button>
+
+        <div id="auth-user-controls" class="auth-user-controls" style="display:none;">
+          <button type="button" class="btn btn-primary btn-sm" data-open-modal="modal-create-post">
+            <img src="images/icons/add.svg" alt="" width="14" height="14" class="icon-img icon-sm" aria-hidden="true" />
+            <span>Create Post</span>
+          </button>
+          <img
+            id="nav-user-avatar"
+            src="https://i.pravatar.cc/150?u=default"
+            alt="Your profile avatar"
+            width="34"
+            height="34"
+            class="navbar-avatar"
+          />
+          <button type="button" class="btn btn-outline btn-sm" id="btn-google-signout">
+            <span>Sign Out</span>
+          </button>
+        </div>
+
+        <button type="button" class="mobile-menu-btn" id="btn-mobile-menu" aria-label="Open navigation menu" aria-controls="mobile-nav-dialog">
+          <img src="images/icons/filters.svg" alt="" width="20" height="20" class="icon-img icon-lg" aria-hidden="true" />
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================
+       MAIN APPLICATION SHELL
+  ======================================================== -->
+  <main id="main-content">
+
+    <!-- ======================================================
+         VIEW 1: HOME / LANDING PAGE
+    ====================================================== -->
+    <section id="view-home" class="view active" aria-labelledby="home-hero-heading">
+      <!-- Above-The-Fold Dark Hero -->
+      <div class="hero">
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">Exclusive to <span class="ruhuna-accent">Ruhuna</span> Students</p>
+
+            <h1 id="home-hero-heading" tabindex="-1">
+              Your Skills Are Someone Else’s <span class="accent">Opportunity</span>
+            </h1>
+
+            <p class="hero-sub">
+              Trade Skills. Build Community. Exchange for Growth. Peer-to-peer learning without spending money.
+            </p>
+
+            <div class="hero-buttons">
+              <button type="button" class="btn btn-hero-primary" data-view-target="explore">
+                <span>Get Started Free</span>
+              </button>
+              <button type="button" class="btn btn-hero-secondary" data-view-target="explore">
+                <span>Explore All Skills</span>
+                <img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="match-card-container">
+              <div class="match-card" role="region" aria-label="SkillSwap Exchange preview">
+                <div class="match-card-header">
+                  <img
+                    src="images/SkillSwap%20Swapmark%20Logo.png"
+                    alt="SkillSwap"
+                    class="match-card-logo"
+                    width="208"
+                    height="52"
+                    fetchpriority="high"
+                  />
+                </div>
+
+                <div class="match-swap-grid">
+                  <div class="match-peer-box">
+                    <span class="match-mono-label">I CAN TEACH</span>
+                    <div class="match-skill-feature">
+                      <img src="images/figma_5968705.png" alt="" width="56" height="56" class="match-skill-big-icon" aria-hidden="true" />
+                      <div class="match-skill-copy">
+                        <div class="match-skill-title">UI Design</div>
+                        <span class="match-skill-sub">Figma · Design Basics</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="match-swap-connector" aria-hidden="true">
+                    <span class="match-swap-badge">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16V4m0 0L3 8m4-4l4 4"></path><path d="M17 8v12m0 0l4-4m-4 4l-4-4"></path></svg>
+                    </span>
+                  </div>
+
+                  <div class="match-peer-box">
+                    <span class="match-mono-label">I WANT TO LEARN</span>
+                    <div class="match-skill-feature">
+                      <img src="images/python_5968350.png" alt="" width="56" height="56" class="match-skill-big-icon" aria-hidden="true" />
+                      <div class="match-skill-copy">
+                        <div class="match-skill-title">Python</div>
+                        <span class="match-skill-sub">Programming · Basics</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="match-card-footer">
+                  <div class="match-session-meta">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    <span>Thu · 6:00 PM – 7:30 PM</span>
+                  </div>
+                  <button type="button" class="match-card-action" data-view-target="explore">
+                    <span>Find a Match</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-social">
+            <div class="hero-social-title">Skills traded by exchange users</div>
+            <div class="hero-avatars">
+              <img src="https://i.pravatar.cc/150?u=kavindu" alt="Student member" width="32" height="32" />
+              <img src="https://i.pravatar.cc/150?u=nimesha" alt="Student member" width="32" height="32" />
+              <img src="https://i.pravatar.cc/150?u=tharushi" alt="Student member" width="32" height="32" />
+              <img src="https://i.pravatar.cc/150?u=sasindu" alt="Student member" width="32" height="32" />
+              <img src="https://i.pravatar.cc/150?u=dilini" alt="Student member" width="32" height="32" />
+              <span class="count">+1.2k</span>
+            </div>
+            <div class="hero-community">Community of 1,200+ university learners</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Light Mode Below the Fold -->
+      <div class="light-canvas-wrap">
+        <div class="container">
+          <!-- 4-Column Feature Strip -->
+          <section class="feature-strip" aria-label="Core benefits">
+            <div class="feature-strip-item">
+              <div class="feature-strip-icon" aria-hidden="true"><img src="images/icons/connect.svg" alt="" width="20" height="20" class="icon-img icon-lg" /></div>
+              <h2>Connect with Fellow Students</h2>
+            </div>
+            <div class="feature-strip-item">
+              <div class="feature-strip-icon" aria-hidden="true"><img src="images/icons/swap.svg" alt="" width="20" height="20" class="icon-img icon-lg" /></div>
+              <h2>Exchange Skills Not Money</h2>
+            </div>
+            <div class="feature-strip-item">
+              <div class="feature-strip-icon" aria-hidden="true"><img src="images/icons/book.svg" alt="" width="20" height="20" class="icon-img icon-lg" /></div>
+              <h2>Learn &amp; Teach Together</h2>
+            </div>
+            <div class="feature-strip-item">
+              <div class="feature-strip-icon" aria-hidden="true"><img src="images/icons/netwrok_node.svg" alt="" width="20" height="20" class="icon-img icon-lg" /></div>
+              <h2>Grow Your Network</h2>
+            </div>
+          </section>
+
+          <!-- Explore Skills Section -->
+          <section class="skills-section" aria-labelledby="home-skills-heading">
+            <div class="skills-section-left">
+              <h2 id="home-skills-heading" class="section-title">Explore Skills in Our Community</h2>
+              <p class="section-lead">Discover what others can teach and what you can learn in 1-on-1 practical peer sessions.</p>
+              <button type="button" class="btn btn-primary" data-view-target="explore">
+                <span>Explore All Skills</span>
+                <img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+              </button>
+            </div>
+
+            <div class="skills-grid">
+              <button type="button" class="skill-cat-card reveal-on-scroll" data-category-filter="Tech">
+                <span class="skill-cat-icon" aria-hidden="true"><img src="images/icons/code.svg" alt="" width="20" height="20" class="icon-img icon-lg" /></span>
+                <span class="skill-cat-content">
+                  <span class="skill-cat-title">Programming</span>
+                  <span class="meta">Web, Python, Java</span>
+                </span>
+                <span class="cat-member-count">1.2k+</span>
+                <span class="arrow" aria-hidden="true"><img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" /></span>
+              </button>
+
+              <button type="button" class="skill-cat-card reveal-on-scroll" data-category-filter="Design">
+                <span class="skill-cat-icon" aria-hidden="true"><img src="images/icons/design.svg" alt="" width="20" height="20" class="icon-img icon-lg" /></span>
+                <span class="skill-cat-content">
+                  <span class="skill-cat-title">Design</span>
+                  <span class="meta">UI/UX, Graphic Design</span>
+                </span>
+                <span class="cat-member-count">980+</span>
+                <span class="arrow" aria-hidden="true"><img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" /></span>
+              </button>
+
+              <button type="button" class="skill-cat-card reveal-on-scroll" data-category-filter="Language">
+                <span class="skill-cat-icon" aria-hidden="true"><img src="images/icons/languages.svg" alt="" width="20" height="20" class="icon-img icon-lg" /></span>
+                <span class="skill-cat-content">
+                  <span class="skill-cat-title">Languages</span>
+                  <span class="meta">English, Sinhala, Japanese</span>
+                </span>
+                <span class="cat-member-count">850+</span>
+                <span class="arrow" aria-hidden="true"><img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" /></span>
+              </button>
+
+              <button type="button" class="skill-cat-card reveal-on-scroll" data-category-filter="Creative">
+                <span class="skill-cat-icon" aria-hidden="true"><img src="images/icons/video.svg" alt="" width="20" height="20" class="icon-img icon-lg" /></span>
+                <span class="skill-cat-content">
+                  <span class="skill-cat-title">Creative</span>
+                  <span class="meta">Video Editing, Music</span>
+                </span>
+                <span class="cat-member-count">670+</span>
+                <span class="arrow" aria-hidden="true"><img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" /></span>
+              </button>
+
+              <button type="button" class="skill-cat-card reveal-on-scroll" data-category-filter="Business">
+                <span class="skill-cat-icon" aria-hidden="true"><img src="images/icons/business.svg" alt="" width="20" height="20" class="icon-img icon-lg" /></span>
+                <span class="skill-cat-content">
+                  <span class="skill-cat-title">Business</span>
+                  <span class="meta">Marketing, Sales, Data</span>
+                </span>
+                <span class="cat-member-count">720+</span>
+                <span class="arrow" aria-hidden="true"><img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" /></span>
+              </button>
+
+              <button type="button" class="skill-cat-card reveal-on-scroll" data-category-filter="Lifestyle">
+                <span class="skill-cat-icon" aria-hidden="true"><img src="images/icons/lifestyle_tech.svg" alt="" width="20" height="20" class="icon-img icon-lg" /></span>
+                <span class="skill-cat-content">
+                  <span class="skill-cat-title">Lifestyle &amp; Tech</span>
+                  <span class="meta">AI, Public Speaking</span>
+                </span>
+                <span class="cat-member-count">930+</span>
+                <span class="arrow" aria-hidden="true"><img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" /></span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Featured Skill Exchanges -->
+          <section class="py-12" aria-labelledby="featured-exchanges-heading">
+            <div class="section-header-row">
+              <div>
+                <h2 id="featured-exchanges-heading" class="section-title">Featured Skill Exchanges</h2>
+                <p class="section-lead">Discover active students with complementary skills in your community.</p>
+              </div>
+              <button type="button" class="btn btn-ghost" data-view-target="explore">
+                <span>View All</span>
+                <img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+              </button>
+            </div>
+
+            <div id="home-featured-list" class="featured-list"></div>
+          </section>
+
+          <!-- Bottom CTA Banner -->
+          <section class="cta-banner" aria-labelledby="home-cta-heading">
+            <div class="cta-banner-content">
+              <div class="cta-icon" aria-hidden="true"><img src="images/icons/degree.svg" alt="" width="24" height="24" class="icon-img icon-xl" /></div>
+              <div>
+                <h2 id="home-cta-heading">Ready to start your skill journey?</h2>
+                <p>Join SkillSwap today and be part of a growing community of university learners and teachers.</p>
+              </div>
+            </div>
+            <button type="button" class="btn btn-hero-primary" data-view-target="explore">
+              <span>Join SkillSwap</span>
+              <img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+            </button>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         VIEW 2: EXPLORE MARKETPLACE
+    ====================================================== -->
+    <section id="view-explore" class="view" hidden aria-labelledby="explore-page-heading">
+      <div class="container py-12">
+        <header class="app-page-header">
+          <div class="app-page-header-content">
+            <p class="page-eyebrow">CAMPUS DIRECTORY</p>
+            <h1 id="explore-page-heading" class="app-page-title" tabindex="-1">Explore Peer Skill Exchanges</h1>
+            <p class="app-page-subtitle">
+              Discover verified students, connect for complementary 1-on-1 sessions, and trade knowledge freely.
+            </p>
+          </div>
+          <div class="app-page-header-actions">
+            <button type="button" class="btn btn-primary" id="btn-explore-create-post">
+              <img src="images/icons/add.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+              <span>Post a Skill</span>
+            </button>
+          </div>
+        </header>
+
+        <search>
+          <form id="explore-search-form" class="explore-search-bar" role="search">
+            <label for="explore-search-input" class="visually-hidden">Search skills, people, or categories</label>
+            <img src="images/icons/category_search.svg" alt="" width="16" height="16" class="search-icon icon-img icon-md" aria-hidden="true" />
+            <input
+              type="search"
+              id="explore-search-input"
+              name="query"
+              placeholder="Search skills, people, or categories (e.g. Python, Figma, Marketing)..."
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              enterkeyhint="search"
+            />
+            <button type="submit" class="btn-filter-docked">
+              <img src="images/icons/filters.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+              <span>Filter</span>
+            </button>
+          </form>
+        </search>
+
+        <div class="explore-layout">
+          <aside class="filter-sidebar" aria-label="Skill filters">
+            <div class="filter-card">
+              <fieldset class="filter-group">
+                <legend><img src="images/icons/category_search.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /> Categories</legend>
+                <label class="filter-option">
+                  <input type="checkbox" class="filter-cat-cb" value="Tech" />
+                  <span class="filter-option-label">Programming &amp; Tech</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="filter-cat-cb" value="Design" />
+                  <span class="filter-option-label">Design</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="filter-cat-cb" value="Business" />
+                  <span class="filter-option-label">Business</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="filter-cat-cb" value="Language" />
+                  <span class="filter-option-label">Language</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="filter-cat-cb" value="Creative" />
+                  <span class="filter-option-label">Creative</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="filter-cat-cb" value="Lifestyle" />
+                  <span class="filter-option-label">Lifestyle</span>
+                </label>
+              </fieldset>
+
+              <fieldset class="filter-group">
+                <legend><img src="images/icons/levels.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /> Skill Level</legend>
+                <label class="filter-option">
+                  <input type="checkbox" class="filter-level-cb" value="Beginner" />
+                  <span class="filter-option-label">Beginner</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="filter-level-cb" value="Intermediate" />
+                  <span class="filter-option-label">Intermediate</span>
+                </label>
+                <label class="filter-option">
+                  <input type="checkbox" class="filter-level-cb" value="Advanced" />
+                  <span class="filter-option-label">Advanced</span>
+                </label>
+              </fieldset>
+
+              <fieldset class="filter-group">
+                <legend><img src="images/icons/time.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /> Availability</legend>
+                <label class="filter-option">
+                  <input type="radio" name="filter-avail" id="avail-any" value="Any Time" checked />
+                  <span class="filter-option-label">Any Time</span>
+                </label>
+                <label class="filter-option">
+                  <input type="radio" name="filter-avail" value="Weekdays" />
+                  <span class="filter-option-label">Weekdays</span>
+                </label>
+                <label class="filter-option">
+                  <input type="radio" name="filter-avail" value="Weekends" />
+                  <span class="filter-option-label">Weekends</span>
+                </label>
+              </fieldset>
+
+              <button type="button" class="btn-clear-filters" id="btn-clear-filters">
+                <img src="images/icons/filter_off.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+                <span>Clear Filters</span>
+              </button>
+            </div>
+          </aside>
+
+          <div class="explore-results-col">
+            <div class="explore-header">
+              <div>
+                <h2 class="section-title">Skill Exchange Listings</h2>
+                <p class="section-lead">
+                  Showing <span id="explore-active-count" class="count-strong">0</span> active students with complementary skills.
+                </p>
+              </div>
+
+              <div class="sort-control">
+                <label for="explore-sort-select">Sort by:</label>
+                <select id="explore-sort-select" class="sort-select">
+                  <option value="recent">Most Recent</option>
+                  <option value="name">Name (A–Z)</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="explore-listings" class="listings-stack"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         VIEW 3: HOW IT WORKS
+    ====================================================== -->
+    <section id="view-how-it-works" class="view" hidden aria-labelledby="hiw-page-heading">
+      <div class="container py-12">
+        <header class="hiw-header">
+          <div>
+            <p class="page-eyebrow">PEER WORKFLOW</p>
+            <h1 id="hiw-page-heading" class="section-title" tabindex="-1">How It Works</h1>
+            <p class="section-lead">
+              Get started in just a few simple steps and start exchanging skills today.
+              It is easy, safe, and 100% free for university students.
+            </p>
+            <div class="mt-6">
+              <button type="button" class="btn btn-primary" data-view-target="explore">
+                <span>Get Started Now</span>
+                <img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+              </button>
+            </div>
+          </div>
+
+          <div class="card card-flat highlights-card">
+            <div class="highlights-kicker">Platform Highlights</div>
+            <dl class="highlights-list">
+              <div class="highlight-row">
+                <dt><img src="images/icons/groups.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /> Active Students</dt>
+                <dd>1,200+</dd>
+              </div>
+              <div class="highlight-row">
+                <dt><img src="images/icons/star.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /> Avg Session Rating</dt>
+                <dd>4.9 / 5.0</dd>
+              </div>
+              <div class="highlight-row">
+                <dt><img src="images/icons/swap.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /> Student Exchange</dt>
+                <dd>100% Free</dd>
+              </div>
+            </dl>
+          </div>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline-step reveal-on-scroll">
+            <div class="timeline-number" aria-hidden="true">1</div>
+            <article class="timeline-card">
+              <div class="timeline-watermark" aria-hidden="true">01</div>
+              <div class="timeline-text-col">
+                <h2>Create Your Profile</h2>
+                <p>Tell us what you can teach and what you want to learn. Add your skills, interests and availability schedule.</p>
+                <ul class="timeline-checklist">
+                  <li><img src="images/icons/check_mark.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /><span>Add your skills &amp; expertise level</span></li>
+                  <li><img src="images/icons/check_mark.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /><span>Set your weekly availability slots</span></li>
+                  <li><img src="images/icons/check_mark.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /><span>Build a verified university profile</span></li>
+                </ul>
+              </div>
+              <div class="timeline-preview-panel">
+                <div class="timeline-mini-card">
+                  <div class="mini-label">Can Teach</div>
+                  <div class="badges mb-3">
+                    <span class="badge-teach">Python (Advanced)</span>
+                    <span class="badge-teach">Figma</span>
+                  </div>
+                  <div class="mini-label">Want to Learn</div>
+                  <div class="badges">
+                    <span class="badge-learn">React</span>
+                    <span class="badge-learn">Data Analysis</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-step reveal-on-scroll">
+            <div class="timeline-number" aria-hidden="true">2</div>
+            <article class="timeline-card">
+              <div class="timeline-watermark" aria-hidden="true">02</div>
+              <div class="timeline-text-col">
+                <h2>Find Your Match</h2>
+                <p>Browse through skill exchange listings or let our smart matching system suggest people with complementary goals.</p>
+                <ul class="timeline-checklist">
+                  <li><img src="images/icons/check_mark.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /><span>Search skills across multiple categories</span></li>
+                  <li><img src="images/icons/check_mark.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /><span>Filter by level, availability, and rating</span></li>
+                  <li><img src="images/icons/check_mark.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /><span>Discover compatible student profiles</span></li>
+                </ul>
+              </div>
+              <div class="timeline-preview-panel">
+                <div class="timeline-mini-card mini-match-card">
+                  <div class="mini-match-avatars">
+                    <img src="https://i.pravatar.cc/150?u=kavindu" alt="Matched student 1" width="36" height="36" loading="lazy" />
+                    <div class="mini-match-line">
+                      <span>98%</span>
+                    </div>
+                    <img src="https://i.pravatar.cc/150?u=nimesha" alt="Matched student 2" width="36" height="36" loading="lazy" />
+                  </div>
+                  <div class="mini-match-caption">Complementary skill match</div>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-step reveal-on-scroll">
+            <div class="timeline-number" aria-hidden="true">3</div>
+            <article class="timeline-card">
+              <div class="timeline-watermark" aria-hidden="true">03</div>
+              <div class="timeline-text-col">
+                <h2>Connect &amp; Plan</h2>
+                <p>Chat with your match, discuss your mutual learning goals, and schedule a productive 1-on-1 session.</p>
+                <ul class="timeline-checklist">
+                  <li><img src="images/icons/check_mark.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /><span>Send a skill exchange request</span></li>
+                  <li><img src="images/icons/check_mark.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /><span>Agree on a time and online platform</span></li>
+                  <li><img src="images/icons/check_mark.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /><span>Plan structured learning objectives</span></li>
+                </ul>
+              </div>
+              <div class="timeline-preview-panel">
+                <div class="timeline-mini-card">
+                  <div class="mini-sched-head">
+                    <img src="images/icons/schedule.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+                    <span>Session Scheduled</span>
+                  </div>
+                  <div class="mini-sched-slot">
+                    <span>Thu · 6:00 PM - 7:30 PM</span>
+                    <span class="mini-sched-badge">Confirmed</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-step reveal-on-scroll">
+            <div class="timeline-number" aria-hidden="true">4</div>
+            <article class="timeline-card">
+              <div class="timeline-watermark" aria-hidden="true">04</div>
+              <div class="timeline-text-col">
+                <h2>Learn &amp; Grow</h2>
+                <p>Share knowledge, gain hands-on skills, rate your experience, and build meaningful professional connections.</p>
+                <ul class="timeline-checklist">
+                  <li><img src="images/icons/check_mark.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /><span>Teach &amp; learn in dedicated sessions</span></li>
+                  <li><img src="images/icons/check_mark.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /><span>Leave authentic peer feedback</span></li>
+                  <li><img src="images/icons/check_mark.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" /><span>Grow your skills and campus network</span></li>
+                </ul>
+              </div>
+              <div class="timeline-preview-panel">
+                <div class="timeline-mini-card">
+                  <div class="mini-review-head">
+                    <img src="images/icons/star.svg" alt="" width="14" height="14" class="icon-img icon-sm" aria-hidden="true" />
+                    <span>5.0 Peer Review</span>
+                  </div>
+                  <blockquote class="mini-review-quote">
+                    <p>"Completed 1-on-1 Python session. Great real-world examples."</p>
+                  </blockquote>
+                </div>
+              </div>
+            </article>
+          </li>
+        </ol>
+
+        <section class="hiw-cta" aria-labelledby="hiw-cta-heading">
+          <div>
+            <h2 id="hiw-cta-heading">No money. Just skills.</h2>
+            <p>Real students. Real learning. A stronger, collaborative university community.</p>
+          </div>
+          <button type="button" class="btn btn-hero-primary" data-view-target="explore">
+            <span>Join SkillSwap</span>
+            <img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+          </button>
+        </section>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         VIEW 4: ABOUT US
+    ====================================================== -->
+    <section id="view-about" class="view" hidden aria-labelledby="about-page-heading">
+      <div class="container py-12">
+        <header class="app-page-header">
+          <div class="app-page-header-content">
+            <p class="page-eyebrow">OUR MISSION</p>
+            <h1 id="about-page-heading" class="app-page-title" tabindex="-1">About SkillSwap</h1>
+            <p class="app-page-subtitle">
+              A student-built, non-profit peer skill exchange network designed for university campuses.
+            </p>
+          </div>
+        </header>
+
+        <section class="about-pillars-grid" aria-label="Core pillars">
+          <article class="card about-pillar-card">
+            <div class="about-pillar-icon" aria-hidden="true">
+              <img src="images/icons/swap.svg" alt="" width="20" height="20" class="icon-img icon-lg" />
+            </div>
+            <h2>100% Free Exchange</h2>
+            <p>No fees, subscriptions, or paid tutoring. Every session is a fair 1-on-1 trade of skills and time.</p>
+          </article>
+
+          <article class="card about-pillar-card">
+            <div class="about-pillar-icon" aria-hidden="true">
+              <img src="images/icons/groups.svg" alt="" width="20" height="20" class="icon-img icon-lg" />
+            </div>
+            <h2>Campus Community</h2>
+            <p>Built exclusively for university students to connect across faculties, share practical skills, and collaborate.</p>
+          </article>
+
+          <article class="card about-pillar-card">
+            <div class="about-pillar-icon" aria-hidden="true">
+              <img src="images/icons/book.svg" alt="" width="20" height="20" class="icon-img icon-lg" />
+            </div>
+            <h2>Learn by Teaching</h2>
+            <p>Reinforce what you already know by mentoring a fellow student while picking up a brand-new skill in return.</p>
+          </article>
+        </section>
+
+        <div class="about-split-grid">
+          <article class="card about-info-card">
+            <h2>Why We Built SkillSwap</h2>
+            <p>
+              Every university campus is full of talented students—some are great at Python or UI design, while others excel at languages, photography, or public speaking.
+            </p>
+            <p>
+              Yet students often struggle to find affordable ways to learn skills outside their own degree program. SkillSwap solves this by connecting peers directly so anyone can teach what they know and learn what they need.
+            </p>
+            <div class="about-guidelines-box">
+              <h3>Community Guidelines</h3>
+              <ul>
+                <li>Be punctual and respect your partner's schedule.</li>
+                <li>Keep all exchanges strictly non-commercial and peer-led.</li>
+                <li>Share honest, constructive feedback after each session.</li>
+              </ul>
+            </div>
+          </article>
+
+          <section class="card about-info-card accordion" aria-labelledby="about-faq-heading">
+            <h2 id="about-faq-heading">Frequently Asked Questions</h2>
+            <div class="about-faq-list">
+              <details open>
+                <summary>Do I need to pay anything to use SkillSwap?</summary>
+                <div class="faq-answer">
+                  <p>No. SkillSwap is completely free for all students. No money is exchanged between learners.</p>
+                </div>
+              </details>
+              <details>
+                <summary>Where do skill exchange sessions happen?</summary>
+                <div class="faq-answer">
+                  <p>You and your match decide—meet on campus at the library, a study lounge, or online via video call.</p>
+                </div>
+              </details>
+              <details>
+                <summary>What if I only want to teach one skill?</summary>
+                <div class="faq-answer">
+                  <p>That is totally fine! Even one skill like Excel, Guitar, or Spoken English can help another student.</p>
+                </div>
+              </details>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         VIEW 5: CONTACT US
+    ====================================================== -->
+    <section id="view-contact" class="view" hidden aria-labelledby="contact-page-heading">
+      <div class="container py-12">
+        <header class="app-page-header">
+          <div class="app-page-header-content">
+            <p class="page-eyebrow">CAMPUS SUPPORT</p>
+            <h1 id="contact-page-heading" class="app-page-title" tabindex="-1">Get in Touch with SkillSwap</h1>
+            <p class="app-page-subtitle">
+              Have questions about peer exchanges, partnership ideas, or campus feedback? Send us a message.
+            </p>
+          </div>
+          <div class="app-page-header-actions">
+            <a href="mailto:wwwkldulaksha@gmail.com" class="btn btn-secondary">
+              <img src="images/icons/connect.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+              <span>Direct Email</span>
+            </a>
+          </div>
+        </header>
+
+        <div class="contact-grid">
+          <div class="card contact-form-card">
+            <h2 id="contact-form-title" class="contact-card-heading">
+              <img src="images/icons/connect.svg" alt="" width="20" height="20" class="icon-img icon-lg" aria-hidden="true" />
+              <span>Send a Message</span>
+            </h2>
+            <p class="contact-card-sub">
+              Fill out the form below and we will respond to your email as soon as possible.
+            </p>
+
+            <form id="contact-form" aria-labelledby="contact-form-title" novalidate>
+              <div class="form-group">
+                <label for="contact-name">Your Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="contact-name" name="name" autocomplete="name" placeholder="e.g. Dulaksha Bandara" required data-error="contact-name-error" />
+                <div id="contact-name-error" class="error-msg">Error: Please enter your name.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-email">Your Email Address <span aria-hidden="true">*</span></label>
+                <span id="contact-email-hint" class="field-hint">Format: you@university.edu</span>
+                <input type="email" id="contact-email" name="email" autocomplete="email" inputmode="email" autocorrect="off" autocapitalize="none" spellcheck="false" placeholder="e.g. you@university.edu" aria-describedby="contact-email-hint" required data-error="contact-email-error" />
+                <div id="contact-email-error" class="error-msg">Error: Enter a valid email address (e.g. you@university.edu).</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject">Subject <span aria-hidden="true">*</span></label>
+                <input type="text" id="contact-subject" name="subject" placeholder="e.g. Campus partnership, Feature request, Support" required data-error="contact-subject-error" />
+                <div id="contact-subject-error" class="error-msg">Error: Please enter a subject.</div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="How can we help you?" required data-error="contact-message-error"></textarea>
+                <div id="contact-message-error" class="error-msg">Error: Please enter your message.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block" id="btn-contact-submit">
+                <span>Send Message</span>
+                <img src="images/icons/arrow_forward.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+              </button>
+            </form>
+          </div>
+
+          <div class="contact-info-stack">
+            <div class="card contact-info-card">
+              <h3>
+                <img src="images/icons/connect.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+                <span>Direct Email</span>
+              </h3>
+              <p>You can also reach our team directly at:</p>
+              <a href="mailto:wwwkldulaksha@gmail.com" class="contact-email-link">
+                <span>wwwkldulaksha@gmail.com</span>
+                <img src="images/icons/arrow_forward.svg" alt="" width="14" height="14" class="icon-img icon-sm" aria-hidden="true" />
+              </a>
+            </div>
+
+            <div class="card contact-info-card">
+              <h3>
+                <img src="images/icons/time.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+                <span>Response Time</span>
+              </h3>
+              <p>
+                We usually reply within <strong>24 hours</strong> on weekdays. For peer skill exchange requests, please explore student posts on the <strong>Explore</strong> tab.
+              </p>
+            </div>
+
+            <div class="card contact-info-card">
+              <h3>
+                <img src="images/icons/groups.svg" alt="" width="16" height="16" class="icon-img icon-md" aria-hidden="true" />
+                <span>100% Student-to-Student</span>
+              </h3>
+              <p>
+                SkillSwap is non-profit and built for university students to share knowledge freely. No money. Just skills.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================
+       DARK-MODE HIGH-CONTRAST GLOBAL FOOTER
+  ======================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img
+              src="images/SkillSwap%20Swapmark%20Logo.png"
+              alt="SkillSwap"
+              class="footer-brand-logo"
+              width="216"
+              height="54"
+              loading="lazy"
+            />
+          </div>
+          <p class="footer-desc">Exchange Skills. Build Together. Empowering university students to trade knowledge freely.</p>
+        </div>
+        <div>
+          <h2>Quick Links</h2>
+          <ul class="footer-links">
+            <li><button type="button" class="footer-link-btn" data-view-target="home">Home</button></li>
+            <li><button type="button" class="footer-link-btn" data-view-target="explore">Explore</button></li>
+            <li><button type="button" class="footer-link-btn" data-view-target="how-it-works">How It Works</button></li>
+            <li><button type="button" class="footer-link-btn" data-view-target="about">About Us</button></li>
+            <li><button type="button" class="footer-link-btn" data-view-target="contact">Contact Us</button></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Follow Us</h2>
+          <p class="footer-desc footer-social-desc">Connect with Ruhuna students, exchange updates, and community showcases.</p>
+          <div class="footer-social" aria-label="Social media links">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="SkillSwap on GitHub" title="GitHub">
+              <img src="images/github.svg" alt="" width="18" height="18" class="footer-social-img" aria-hidden="true" />
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="SkillSwap on X" title="X (Twitter)">
+              <img src="images/x.svg" alt="" width="18" height="18" class="footer-social-img" aria-hidden="true" />
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="footer-social-btn" aria-label="SkillSwap on Facebook" title="Facebook">
+              <img src="images/facebook.svg" alt="" width="18" height="18" class="footer-social-img" aria-hidden="true" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 SkillSwap. All rights reserved. Built for student peer learning.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================
+       NATIVE TOP-LAYER DIALOGS
+  ======================================================== -->
+
+  <!-- Mobile Navigation Drawer Dialog -->
+  <dialog id="mobile-nav-dialog" class="mobile-nav-dialog" closedby="any" aria-labelledby="mobile-nav-title">
+    <div class="modal-header">
+      <h1 id="mobile-nav-title">Menu</h1>
+      <button type="button" class="modal-close" data-close-modal="mobile-nav-dialog" aria-label="Close navigation menu">
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+    <nav aria-label="Mobile">
+      <ul class="mobile-nav-list">
+        <li><button type="button" class="mobile-nav-link" data-view="home">Home</button></li>
+        <li><button type="button" class="mobile-nav-link" data-view="explore">Explore</button></li>
+        <li><button type="button" class="mobile-nav-link" data-view="how-it-works">How It Works</button></li>
+        <li><button type="button" class="mobile-nav-link" data-view="about">About</button></li>
+        <li><button type="button" class="mobile-nav-link" data-view="contact">Contact</button></li>
+      </ul>
+    </nav>
+  </dialog>
+
+  <!-- Modal 1: Request Skill Exchange -->
+  <dialog id="modal-request-exchange" class="app-dialog" closedby="any" aria-labelledby="request-modal-title">
+    <div class="modal-header">
+      <h1 id="request-modal-title">Request Skill Exchange</h1>
+      <button type="button" class="modal-close" data-close-modal="modal-request-exchange" aria-label="Close dialog">
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+    <form id="form-request-exchange" novalidate>
+      <div id="request-modal-student-info"></div>
+
+      <div class="form-group">
+        <label for="request-skill-select">Skill you want to learn from them <span aria-hidden="true">*</span></label>
+        <select id="request-skill-select" name="wantSkill" required autofocus></select>
+      </div>
+
+      <div class="form-group">
+        <label for="request-offer-input">Skill you offer in exchange <span aria-hidden="true">*</span></label>
+        <input type="text" id="request-offer-input" name="offerSkill" placeholder="e.g. Python, Video Editing" required data-error="request-offer-error" />
+        <div id="request-offer-error" class="error-msg">Error: Enter a skill you can offer in exchange.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="request-time">Proposed Session Time <span aria-hidden="true">*</span></label>
+        <input type="text" id="request-time" name="proposedTime" placeholder="e.g. Wednesday 6:30 PM (Online)" required data-error="request-time-error" />
+        <div id="request-time-error" class="error-msg">Error: Enter a proposed session time.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="request-message">Personal Message</label>
+        <textarea id="request-message" name="message" placeholder="Hi! I'd love to exchange skills with you on..." rows="3"></textarea>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" data-close-modal="modal-request-exchange">Cancel</button>
+        <button type="submit" class="btn btn-primary">Send Exchange Request</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Modal 2: Create Skill Exchange Post -->
+  <dialog id="modal-create-post" class="app-dialog app-dialog-wide" closedby="any" aria-labelledby="create-post-title">
+    <div class="modal-header">
+      <h1 id="create-post-title">Create a Skill Exchange Post</h1>
+      <button type="button" class="modal-close" data-close-modal="modal-create-post" aria-label="Close dialog">
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+    <form id="form-create-post" novalidate>
+      <div class="form-group">
+        <label for="post-role">University &amp; Department / Major <span aria-hidden="true">*</span></label>
+        <input type="text" id="post-role" name="role" placeholder="e.g. UoM · Computer Science" required autofocus data-error="post-role-error" />
+        <div id="post-role-error" class="error-msg">Error: Enter your university and department or major.</div>
+      </div>
+
+      <div class="form-row-2">
+        <div class="form-group">
+          <label for="post-category">Primary Category <span aria-hidden="true">*</span></label>
+          <select id="post-category" name="category" required>
+            <option value="Tech">Tech</option>
+            <option value="Design">Design</option>
+            <option value="Business">Business</option>
+            <option value="Language">Language</option>
+            <option value="Creative">Creative</option>
+            <option value="Lifestyle">Lifestyle</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="post-level">Skill Level <span aria-hidden="true">*</span></label>
+          <select id="post-level" name="level" required>
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate" selected>Intermediate</option>
+            <option value="Advanced">Advanced</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="post-teach-skills">Skills I Can Teach <span aria-hidden="true">*</span></label>
+        <span id="post-teach-hint" class="field-hint">Separate multiple skills with commas</span>
+        <input type="text" id="post-teach-skills" name="teachSkills" placeholder="e.g. React, JavaScript, Web Design" aria-describedby="post-teach-hint" required data-error="post-teach-error" />
+        <div id="post-teach-error" class="error-msg">Error: List at least one skill you can teach.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="post-learn-skills">Skills I Want to Learn <span aria-hidden="true">*</span></label>
+        <span id="post-learn-hint" class="field-hint">Separate multiple skills with commas</span>
+        <input type="text" id="post-learn-skills" name="learnSkills" placeholder="e.g. Python, Machine Learning, Figma" aria-describedby="post-learn-hint" required data-error="post-learn-error" />
+        <div id="post-learn-error" class="error-msg">Error: List at least one skill you want to learn.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="post-avail">Preferred Availability <span aria-hidden="true">*</span></label>
+        <select id="post-avail" name="availability" required>
+          <option value="Any Time">Any Time</option>
+          <option value="Weekdays">Weekdays</option>
+          <option value="Weekends">Weekends</option>
+        </select>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" data-close-modal="modal-create-post">Cancel</button>
+        <button type="submit" class="btn btn-primary">Publish Post</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Modal 3: Confirm Delete Post -->
+  <dialog id="modal-confirm-delete" class="app-dialog app-dialog-sm" closedby="any" aria-labelledby="confirm-delete-title">
+    <div class="modal-header">
+      <h1 id="confirm-delete-title">Delete Skill Post?</h1>
+      <button type="button" class="modal-close" data-close-modal="modal-confirm-delete" aria-label="Close dialog">
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+    <p class="confirm-delete-copy">
+      This will permanently remove your skill exchange post from the marketplace. This action cannot be undone.
+    </p>
+    <div class="modal-actions">
+      <button type="button" class="btn btn-outline" data-close-modal="modal-confirm-delete" autofocus>Cancel</button>
+      <button type="button" class="btn btn-danger" id="btn-confirm-delete">Delete Post</button>
+    </div>
+  </dialog>
+
+  <!-- Accessible Toast Notification -->
+  <div id="app-toast" class="toast hidden" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Application Scripts -->
+  <script src="js/data.js?v=4.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="js/app.js?v=5.0"></script>
+  <script type="module" src="js/firebase.js?v=4.0"></script>
+</body>
+</html>
